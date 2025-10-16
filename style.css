@@ -1,0 +1,421 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html{
+  scroll-behavior: smooth;
+}
+/* Body */
+body {
+  font-family: "Nunito", sans-serif;
+}
+
+/* Logo */
+#logo {
+  display: flex;
+  align-items: center;
+}
+#logo #gambar {
+  height: 57px;
+  flex-shrink: 0;
+}
+#logo #tulisan {
+  height: 57px;
+  flex-shrink: 0;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: transparent;
+  padding: 20px 60px;
+  font-weight:bolder;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  gap: 50px;
+  
+}
+#navbar{
+  position: relative;
+}
+/* Daftar menu */
+#navbar ul {
+  display: flex;
+  position: relative;
+  list-style: none;
+  gap: 20px;
+  background-color: white;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: 49px;
+  
+}
+
+/* Link menu */
+#navbar ul li a {
+  font-size: 24px;
+  font-weight: bolder;
+  color: inherit; /* nanti diganti JS sesuai warna default */
+  text-decoration: none;
+  height: 33px;
+  padding: 4px 17px;
+  cursor: pointer;
+  position: relative;
+  z-index: 2;
+  transition: 0.3s;
+}
+
+/* Link aktif */
+#navbar ul li a.active {
+  color: white;
+}
+
+/* Indicator biru */
+.indicator {
+  position: absolute;
+  top: 8px;
+  left: 60px;
+  width: 102px; /* nanti diganti JS sesuai link aktif */
+  height: calc(100% - 16px);
+  background: #00bcd4;
+  border-radius: 30px;
+  transition: 0.3s;
+  z-index: 1;
+}
+section.halaman{
+  padding: 40px 60px;
+  min-height : 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding: 40px;
+  text-align: center;
+  transition: background-color 0.5s;
+}
+#beranda{
+  display:flex;
+  gap: 3rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.foto{
+  margin-left: 7%;
+}
+.foto img{
+  position: relative;
+  width:20vw;
+  border-radius: 50%;
+  cursor: pointer;
+  
+}
+.text{
+  text-align: left;
+}
+.text p{
+  font-size: 1.3rem;
+  font-weight:bolder;
+
+}
+.text h1{
+  font-size: 4rem;
+  font-weight:bolder;
+}
+.text h3{
+  font-size: 1.5rem;
+}
+
+#tentang {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  grid-column-gap: 0px;
+  grid-row-gap: 0px;
+  gap : 2rem;
+}
+
+#tentang #jadwal { 
+  grid-area: 1 / 2 / 6 / 4; 
+  background-color: white;
+  text-align: center;
+  padding: 40px;
+  height: 75vh;
+  margin-top: 77px;
+  box-shadow: 0px 10px 20px #c5c5c5;
+  border: none;
+  border-radius: 32px;
+  color: #1fa7e1;
+  font-weight: bolder;
+}
+#jadwal h2{
+  padding-bottom: 5px;
+  
+}
+#jadwal p{
+  padding-bottom: 5px;
+}
+.hari-container{
+  display: grid;
+  grid-template-columns: repeat(7,1fr);
+  gap: 0.6rem;
+  margin-bottom : 20px;
+  
+}
+.hari {
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background-color: #1fa7e1;
+  color : white;
+  font-size: 1rem;
+  font-weight: bolder;
+  font-family: "Nunito", sans-serif;
+  box-shadow : 0px 5px 0px #1383B1;
+  transition: box-shadow 0.2s ease;
+  cursor:pointer;
+}
+.hari:active{
+  box-shadow: none;
+  transform: translateY(2px);
+}
+#tentang #diri { 
+  grid-area: 1 / 1 / 6 / 2; 
+  background-color: white;
+  text-align: center;
+  padding: 40px;
+  height: 75vh;
+  margin-top: 77px;
+  box-shadow: 0px 10px 20px #c5c5c5;
+  border: none;
+  border-radius: 32px;
+  color: #1fa7e1;
+  font-weight: bolder;
+  text-align: left;
+  place-content:center;
+}
+#diri img{
+  width : 100%;
+  text-align: center;
+
+}
+
+#isi-jadwal {
+  background-color: #f5f5f5;
+  border-radius: 10px;
+  padding: 20px;
+  min-height: 100px;
+  color: #333;
+  padding-top : 10px;
+}
+#tutor {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  height: 100vh;
+  overflow: hidden;
+  color: #fff;
+  font-family: "Nunito", sans-serif;
+}
+
+.slider {
+  position: relative;
+  width: 80vw;
+  height: 80vh;
+  overflow: hidden;
+  border-radius: 25px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+  top: 48px;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 25px;
+  text-align: left;
+  padding: 40px 60px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  color: #fff;
+  transition: transform 0.7s ease, opacity 0.7s ease;
+  opacity: 0;
+  transform: translateX(100%);
+}
+
+.slide.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+.slide.active a{
+  text-decoration: none;
+  color: #7274ed;
+  font-weight: bolder;
+}
+
+.slide.prev {
+  opacity: 0;
+  transform: translateX(-100%);
+}
+
+.slide.next {
+  opacity: 0;
+  transform: translateX(100%);
+}
+
+.slide pre {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-family: "Courier New", monospace;
+  font-size: 1rem;
+  white-space: pre-wrap;
+}
+
+.arrow {
+  background: none;
+  border: none;
+  font-size: 3rem;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+  z-index: 10;
+}
+
+.arrow:hover {
+  color: black;
+}
+
+@media (max-width: 768px) {
+  .slider {
+    width: 90vw;
+    height: 70vh;
+    padding: 20px;
+  }
+  .slide {
+    padding: 20px;
+    font-size: 0.9rem;
+  }
+}
+/* ======================
+   WEB SEDERHANA SECTION
+====================== */
+.web-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2rem;
+  color: white;
+  width: 90%;
+  flex-wrap: wrap;
+}
+
+.video-box {
+  flex: 1 1 45%;
+  position: relative;
+  padding-top: 28%;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  background-color: #222;
+}
+
+.video-box iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 15px;
+}
+
+.penjelasan {
+  flex: 1 1 45%;
+  background-color: white;
+  color: #333;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  text-align: left;
+  font-family: "Nunito", sans-serif;
+  
+}
+
+.penjelasan h2 {
+  color: #e64a4a;
+}
+
+.penjelasan pre {
+  background: #f5f5f5;
+  color: #222;
+  padding: 15px;
+  border-radius: 10px;
+  font-family: "Courier New", monospace;
+  overflow-x: auto;
+}
+
+@media (max-width: 900px) {
+  .web-container {
+    flex-direction: column;
+  }
+  .video-box, .penjelasan {
+    flex: 1 1 100%;
+  }
+}
+/* === Bagian Kesan dan Pesan === */
+#kesan {
+  padding: 40px;
+  text-align: left;
+  background-color: #c7dfcc;
+  font-family: "Nunito", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#kesan h2 {
+  color: #2b4d33;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+#kesan div {
+  background: #ffffff;
+  width: 80%;
+  max-width: 800px;
+  padding: 20px 25px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  border-left: 6px solid #72d266;
+}
+
+#kesan h3 {
+  color: #2f855a;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+#kesan p {
+  background: #f9f9f9;
+  padding: 12px 15px;
+  border-radius: 6px;
+  border-left: 4px solid #3b82f6;
+  color: #333;
+  line-height: 1.6;
+}
+

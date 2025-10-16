@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  <title>Meowffee</title>
+</head>
+<body>
+  <nav>
+    <div id="logo">
+      <img id="gambar" src="images/ambar.png" alt="">
+      <img id="tulisan" src="images/tulisan.png" alt="">
+    </div>
+    <div id="navbar">
+      <ul>
+        <li><a href="#beranda" class="active">Beranda</a></li>
+        <li><a href="#tentang" data-color="#3aaada">Tentang Saya</a></li>
+        <li><a href="#tutor" data-color="#7373ED">Tutorial</a></li>
+        <li><a href="#web" data-color="#FE8C89">Web Sederhana</a></li>
+        <li><a href="#kesan" data-color="#72D266">Kesan dan Pesan</a></li>
+      </ul>
+      <div class="indicator"></div>
+    </div>
+  </nav>
+
+  <section id="beranda" class="halaman" style="background-color: #FFCFE2;">
+    <div class="foto">
+      <img src="images/fotoj.png" alt="">
+    </div>
+    <div class="text">
+      <p>Halooo! Aku</p>
+      <h1>Umri Marsyifa</h1>
+      <h3>Si penyuka kopi dan kode 👩‍💻 <br>Saat ini aku fokus ngulik desain antarmuka dan front-end development<br>karena menurutku, keindahan dan logika bisa berjalan bareng 😎</h3>
+    </div>
+    
+  </section>
+    
+  <section id="tentang" class="halaman" style="background-color: #bae5f7;">
+    <div id="diri">
+      <img src="images/hijab.jpg" alt="">
+      <p>Nama   : Umri Marsyifa</p>
+      <p>NIM    : 241401029</p>
+      <p>KOM    : B</p>
+      <p>Hobi   : Design, Nonton, Ngoding</p>
+      <p>Motto  : Dibalik kesulitan pasti ada kemudahan</p>
+    </div>
+    <div id="jadwal">
+      <h2>Jadwal Kuliah</h2>
+      <p>Tekan tombolnya yaa👇</p>
+      <div class="hari-container">
+        <button class="hari" data-hari="Senin">Senin</button>
+        <button class="hari" data-hari="Selasa">Selasa</button>
+        <button class="hari" data-hari="Rabu">Rabu</button>
+        <button class="hari" data-hari="Kamis">Kamis</button>
+        <button class="hari" data-hari="Jumat">Jumat</button>
+        <button class="hari" data-hari="Sabtu">Sabtu</button>
+        <button class="hari" data-hari="Minggu">Minggu</button>
+      </div>
+      <div class="isi-jadwal" id="jadwal-detail">
+
+      </div>
+    </div>
+  </section>
+
+  <section id="tutor" class="halaman" style="background-color: #adadfa;">
+    <button id="prev" class="arrow">◀</button>
+
+  <div class="slider">
+    <!-- HTML -->
+    <div class="slide active" style="background-color:#f996ba;">
+      <h2>💡 Tutorial HTML</h2>
+      <h3>1. Apa itu HTML</h3>
+      <p>
+        HTML (HyperText Markup Language) adalah bahasa dasar untuk membuat struktur halaman web.
+        HTML digunakan untuk menentukan isi, tata letak, dan elemen-elemen seperti teks, gambar, dan tautan di halaman web.
+      </p>
+      <h3>2. Struktur Dasar HTML</h3>
+      <p>
+        Setiap file HTML memiliki kerangka dasar seperti ini:
+      </p>
+      <pre>
+        &lt;html&gt;
+          &lt;head&gt;
+            &lt;title&gt;Judul Halaman&lt;/title&gt;
+          &lt;/head&gt;
+          &lt;body&gt;
+            &lt;h1&gt;Halo Dunia!&lt;/h1&gt;
+            &lt;p&gt;Ini paragraf pertama.&lt;/p&gt;
+          &lt;/body&gt;
+        &lt;/html&gt;
+      </pre>
+      <p>
+        🧩 Penjelasan: <br>
+        &lt;!DOCTYPE html&gt; → menandakan ini adalah dokumen HTML5. <br>
+        &lt;html&gt; → elemen utama dari halaman. <br>
+        &lt;head&gt; → bagian informasi (judul, meta, link CSS, dll). <br>
+        &lt;body&gt; → isi utama yang terlihat di browser.
+      </p>
+      <p>
+        Untuk penjelasan lengkapnya ada di <a href="https://www.w3schools.com/html/">website w3school</a>.
+      </p>
+
+    </div>
+
+    <!-- CSS -->
+    <div class="slide" style="background-color:#3aaada;">
+      <p>
+        🎨 <b>Apa itu CSS?</b><br>
+        CSS (Cascading Style Sheets) digunakan untuk mengatur tampilan dan gaya halaman web, seperti warna, ukuran, dan posisi elemen.<br><br>
+
+        <b>Contoh kode CSS:</b><br>
+        &lt;style&gt;<br>
+        &nbsp;&nbsp;body { background-color: #f0f0f0; font-family: Arial; }<br>
+        &nbsp;&nbsp;h1 { color: blue; text-align: center; }<br>
+        &nbsp;&nbsp;p { color: #333; }<br>
+        &lt;/style&gt;<br><br>
+
+        <b>Penjelasan:</b><br>
+        🎨 &lt;style&gt; ... &lt;/style&gt; digunakan untuk menulis CSS di dalam HTML.<br>
+        🎨 Bisa juga ditulis di file terpisah (.css).<br>
+        🎨 Properti umum: <br>
+        &nbsp;&nbsp;- color → warna teks <br>
+        &nbsp;&nbsp;- background-color → warna latar belakang <br>
+        &nbsp;&nbsp;- font-size → ukuran teks <br>
+        &nbsp;&nbsp;- margin / padding → jarak antar elemen <br>
+        </p>
+        <p>
+        Untuk penjelasan lengkapnya ada di <a href="https://www.w3schools.com/css/default.asp">website w3school</a>.
+      </p>
+
+    </div>
+
+    <!-- JavaScript -->
+    <div class="slide" style="background-color:#7373ed;">
+      <p>
+      ⚙️ <b>Apa itu JavaScript?</b><br>
+      JavaScript adalah bahasa pemrograman yang membuat halaman web menjadi interaktif (bisa respon klik, animasi, dan logika).<br><br>
+
+      <b>Contoh kode JavaScript:</b><br>
+      &lt;script&gt;<br>
+      &nbsp;&nbsp;function sapa() {<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;alert("Halo, selamat datang di websitemu!");<br>
+      &nbsp;&nbsp;}<br>
+      &lt;/script&gt;<br><br>
+
+      &lt;button onclick="sapa()"&gt;Klik Aku&lt;/button&gt;<br><br>
+
+      <b>Penjelasan:</b><br>
+      🧠 &lt;script&gt; ... &lt;/script&gt; digunakan untuk menulis JavaScript.<br>
+      🧠 Fungsi <i>onclick</i> memanggil fungsi saat tombol diklik.<br>
+      🧠 Bisa juga ditulis di file terpisah (.js).<br>
+      </p>
+
+    </div>
+
+    <!-- Tailwind CSS -->
+    <div class="slide" style="background-color:#72d266;">
+      <p>
+      💨 <b>Apa itu Tailwind CSS?</b><br>
+      Tailwind CSS adalah framework CSS berbasis <i>utility class</i> yang membuat styling lebih cepat tanpa menulis CSS manual.<br><br>
+    
+
+      <b>Contoh penggunaan:</b><br>
+      &lt;h1 class="text-3xl font-bold text-blue-600 text-center"&gt;Halo Dunia&lt;/h1&gt;<br>
+      &lt;button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded"&gt;Klik Aku&lt;/button&gt;<br><br>
+
+      <b>Penjelasan:</b><br>
+      💨 <code>text-3xl</code> → ukuran teks besar<br>
+      💨 <code>font-bold</code> → teks tebal<br>
+      💨 <code>bg-blue-500</code> → warna latar biru<br>
+      💨 <code>hover:bg-blue-700</code> → warna berubah saat di-hover<br>
+      💨 <code>py-2 px-4</code> → padding vertikal & horizontal<br>
+      💨 <code>rounded</code> → sudut tombol melengkung<br><br>
+
+      <b>Cara pakai Tailwind:</b><br>
+      Tambahkan link CDN di &lt;head&gt;:<br>
+      &lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;<br>
+      </p>
+
+    </div>
+  </div>
+
+  <button id="next" class="arrow">▶</button>
+  </section>
+
+  <section id="web" class="halaman" style="background-color: #ffaaa8;">
+    <div class="web-container">
+        <!-- Bagian Video -->
+        <div class="video-box">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/FazgJVnrVuI?si=KnFx8G35p1Qgu-Zh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <!-- Bagian Penjelasan -->
+        <div class="penjelasan">
+          <h2>💡 Cara Membuat Website Sederhana</h2>
+          <p>Langkah-langkah dasar:</p>
+          <ol>
+            <li>Buat file <code>index.html</code></li>
+            <li>Tulis struktur dasar HTML</li>
+            <li>Tambahkan CSS untuk mempercantik tampilan</li>
+            <li>Gunakan JavaScript untuk interaktivitas</li>
+          </ol>
+
+          <h3>🧩 Contoh Source Code:</h3>
+          <pre>
+            &lt;!DOCTYPE html&gt;
+            &lt;html&gt;
+            &lt;head&gt;
+              &lt;title&gt;Website Sederhana&lt;/title&gt;
+              &lt;link rel="stylesheet" href="style.css"&gt;
+            &lt;/head&gt;
+            &lt;body&gt;
+              &lt;h1&gt;Halo Dunia!&lt;/h1&gt;
+              &lt;p&gt;Ini website sederhana pertamaku.&lt;/p&gt;
+            &lt;/body&gt;
+            &lt;/html&gt;
+          </pre>
+
+          <p>📺 Tonton video di kiri untuk penjelasan lengkap selama 7 jam (selamat berjuang 😆).</p>
+        </div>
+      </div>
+  </section>
+
+  <section id="kesan" class="halaman" style="background-color: #c7dfcc;">
+    <h2 style="text-align:center;">Kesan dan Pesan</h2>
+
+  <div style="margin-top:20px;">
+    <h3>Kesan:</h3>
+    <p>Seru banget belajar bikin websiteeee! Awalnya bingung, tapi setelah paham struktur HTML dan CSS, ternyata asik juga 😄
+      <br>
+      Kayak kita udah pusing ngoding nih terus bisa lihat hasilnya langsung itu seneng bangett!
+    </p>
+  </div>
+
+  <div style="margin-top:20px;">
+    <h3>Pesan:</h3>
+    <p>Semoga ke depannya bisa belajar lebih dalam tentang JavaScript dan framework lain biar makin keren!</p>
+  </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
